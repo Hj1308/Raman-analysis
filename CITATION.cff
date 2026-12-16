@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata below."
+title: "Raman Spectrum Analyzer: Quantitative Analysis of Graphene Raman Spectra"
+type: software
+authors: [{family-names: Jafari, given-names: Hoda}]
+doi: 10.5281/zenodo.21109057
+repository-code: "https://github.com/Hj1308/Raman-analysis"
+license: MIT
