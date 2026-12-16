@@ -355,7 +355,7 @@ Raman-analysis/
 
 ```bibtex
 @software{raman_analyzer_2026,
-  author    = {H.J},
+  author    = {Jafari, Hoda},
   title     = {Raman Spectrum Analyzer: Quantitative Analysis of Graphene Raman Spectra},
   year      = {2026},
   publisher = {Zenodo},
@@ -364,7 +364,7 @@ Raman-analysis/
 }
 ```
 
-Plain text: H.J (2026). *Raman Spectrum Analyzer*. Zenodo. https://doi.org/10.5281/zenodo.21109057
+Plain text: Jafari, H. (2026). *Raman Spectrum Analyzer*. Zenodo. https://doi.org/10.5281/zenodo.21109057
 
 ---
 
@@ -430,4 +430,4 @@ Plain text: H.J (2026). *Raman Spectrum Analyzer*. Zenodo. https://doi.org/10.52
 
 ## Author
 
-H.J — Researcher, Chemistry
+Hoda Jafari — Researcher, Chemistry
